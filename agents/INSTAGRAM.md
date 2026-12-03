@@ -181,3 +181,12 @@ Goal: Art Week visitors and locals. More views, followers, DMs from buyers and c
 5. Music: ElevenLabs (price first) or silent.
 6. Media for South Point Tower, Duck World, UV.
 7. Which spots are open to the public, for the DUCK DM reply.
+
+### Dec 3 evening: owner feedback and teaser (V owner unless marked)
+1. Reel 1: owner likes it; he would cut it faster ("chop it up"). Default from now: quick cuts, about 1.7 seconds per shot.
+2. Owner number: about 40,000 ducks across UnityBeak, Americana, PASTEL, LOVE and Pink Proud Love ("like 35, 40,000. I would say 40,000"). Use 40,000.
+3. Owner idea: a teaser that lists the locations quickly with video of each; call to action "Want to know more? DM us"; contest: photos at 2 or more locations win a custom made artwork at 50% off.
+4. Florida law (V, Fla. Stat. 849.094, 2025 text): a game promotion with total announced prize value over $5,000 must file its rules and prize list with the Department of Agriculture and Consumer Services 7 days before it starts, hold a trust account or surety bond for the prize value, and report winners of prizes over $25 within 60 days.
+5. Proposed contest rule (waiting on owner): best photo wins, judged by the owner; entries by DM until Dec 12; caption says the promotion is not sponsored, run or endorsed by Instagram.
+6. Built: teaser "Can you find the 40,000 ducks?", 12.4 seconds, 1080x1920, quick cuts: Normandy top down hook; Normandy kiss (UnityBeak); Detour at Moda (Pink Proud Love above Americana, DJI_0075 at 0:14); 2600 Biscayne (PASTEL top down, DJI_0074 at 3:25); Context Art Miami (duck with a big red heart, DJI_0073 at 1:14); end cards over the Normandy ascent. File: C:\Users\fyebn\AppData\Local\Temp\claude\s\783426381078\scratchpad\reel1\FLY_Teaser_40000_Ducks.mp4 (scratchpad, temporary). Fair clip identity as Context: U (labeled from the owner list).
+7. Proposed: teaser posts Thu Dec 4 12:30 PM in place of Reel 1; Reel 1 moves to Fri Dec 5 as spot #1. Waiting on owner yes.
