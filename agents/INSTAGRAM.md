@@ -1,5 +1,5 @@
 # Instagram agent (FLY Miami Art, @flymiami.art)
-Status: DRAFT 1, October 18 2026. V = verified. U = unknown.
+Status: DRAFT 1, October 18 2026. Updated December 3 2026. V = verified. U = unknown.
 
 ## Goal
 Sell art and get commissions. Daily content, reply drafts, buyer scouting. Owner approves anything public.
@@ -66,3 +66,118 @@ Sell art and get commissions. Daily content, reply drafts, buyer scouting. Owner
 
 ## Not done yet
 1. Nothing here has been tested. No post has been made.
+
+## Art Week campaign, Dec 3 to Dec 12 2026 (owner brief Dec 3, V)
+Goal: Art Week visitors and locals. More views, followers, DMs from buyers and commission leads.
+
+### Brief rules (V, owner Dec 3)
+1. Reels first: 9:16, 7 to 15 seconds, hook on screen in the first second, movement in every shot, ending loops back to the start.
+2. Hook: a surprising number or a question. Owner examples: "This duck is made of 1,969 ducks." "Have you ever seen an unhappy duck?"
+3. Caption: hook in line 1; keywords in lines 1 and 2 (rubber duck sculpture, Miami public art, Miami artist, Miami Art Week, the location); one call to action (Comment DUCK); sign off "Peace, Love, and Joy."; 3 to 6 hashtags with #FlyMiamiArt.
+4. Every Reel posts twice: regular Reel, and the same Reel as a trial. Collaborator: facundo.yebne.
+5. Before anything posts: video file, full caption and post time at the top of the message. Wait for owner yes.
+6. Post through Composio (proxy POST /me/media, then /me/media_publish). Host media with a Zernio presigned upload. Strip GPS.
+7. After posting, read the post back and show link and caption. Never say live without seeing it.
+8. Evening: insights for every post of the last 48 hours in one table; what worked, what did not, what changes tomorrow.
+9. DMs and comments: drafts in owner voice, owner approves, I send. Hot leads (price, commission, buying) first.
+10. Paid tools (Higgsfield, ElevenLabs music, ads): ask first with the price.
+11. Which piece is at each place and show dates: ask the owner, never guess.
+
+### Where the art is (V owner Dec 3; U where marked)
+1. PASTEL: installed Dec 2 at 2600 Biscayne Blvd. 1,969 mini rubber ducks. Kevin Barry Art Advisory. Arquitectonica development. Posted as a photo Dec 3.
+2. Context Art Miami: UnityBeak: LOVE. Booth U. Dates U.
+3. South Point Tower: works from the first few until now. Pieces U.
+4. Duck World: work on display. Pieces U. Address U.
+5. Normandy Fountain, Miami Beach: UnityBeak.
+6. Detour at Moda Residences, North Bay Village: Pink Proud Love, Americana, Facun-Duck, One World One Game. Dates U.
+
+### UnityBeak at Normandy Fountain (V: owner captions plus footage Dec 3)
+1. Two ducks in a kiss, 14,000 mini ducks.
+2. Hope: red and orange head, yellow body, rainbow heart on her wing.
+3. Resilience: purple and blue head, green and blue body, peace sign on the wing.
+
+### Account data, pulled Dec 3 2026 (V, Composio)
+1. 17,368 followers, 335 posts (Oct 18: 18,216 followers).
+2. Media list reads 300 posts; older posts return error code 100 (made before the business account switch).
+3. Last 90 days: 7 posts, median reach 268.
+4. Reels by post time, Miami time: 12 to 3 PM median reach 709 (30 Reels); 6 to 9 PM median reach 307 (48 Reels).
+5. Best day: Thursday, median reach 647.5 (44 posts). Next: Saturday 385, Tuesday 377, Monday 337, Friday 331, Sunday 314, Wednesday 291.
+6. online_followers metric returns empty.
+7. Aug 11 2026 post, instagram.com/p/Db6nmlaH3G1: 1,758 views, 1,039 reach, 106 likes.
+8. Most views since Apr 21 2026: Jun 5 Reel 2,049 (instagram.com/reel/DZN-OUdz6Og); Aug 21 Reel 1,798 (instagram.com/reel/DcUlLISDEdH); Aug 11 post 1,758.
+9. Dec 3 PASTEL photo, instagram.com/p/DgfgahrlCVx, first read Dec 3: 276 views, 140 reach.
+10. The six biggest Reels (Jan 12 to Feb 15 2026) show 62,852 to 307,937 views each against 621 to 1,331 reach each. Reason U.
+
+### Top 30 posts by views, all time (V, Dec 3; views, reach, likes, comments, shares, saved)
+1. Feb 15 2026 Reel: 307,937; 1,331; 283; 66; 126; 5. instagram.com/reel/DUwlPPbDjxS "heart collection"
+2. Jan 24 2026 Reel: 89,081; 979; 89; 108; 231; 3. instagram.com/reel/DT5sKH7Di0d "visual game"
+3. Jan 12 2026 Reel: 73,969; 939; 73; 98; 60; 2. instagram.com/reel/DTbEN1bEVd0 "creating art gives me peace"
+4. Jan 22 2026 Reel: 72,191; 690; 64; 90; 101; 4. instagram.com/reel/DT0UgvDDpmj "BE A KING OR A QUEEN, Florence Biennale"
+5. Jan 26 2026 Reel: 66,680; 621; 388; 122; 71; 1. instagram.com/reel/DT_bCFrjvtK "look back"
+6. Jan 30 2026 Reel: 62,852; 890; 112; 84; 121; 0. instagram.com/reel/DUI_gA8DqJF "raw glimpse"
+7. Jan 28 2025 Reel: 13,215; 12,317; 42; 1; 3; 0. instagram.com/reel/DFXdmsMuxf9 "Valentine's gift"
+8. Apr 10 2025 Reel: 10,443; 7,636; 665; 100; 52; 26. instagram.com/reel/DISIbK2OG7_ "Meet UnityBeak"
+9. Nov 2 2025 Carousel: 10,412; 2,871; 446; 86; 22; 6. instagram.com/p/DQjHdH9jmCn "Florence Biennale"
+10. Nov 9 2025 Reel: 8,442; 921; 66; 29; 3; 0. instagram.com/reel/DQ19hwXjhz7 "From Florence to Miami"
+11. Apr 21 2026 Reel: 7,766; 315; 29; 0; 2; 0. instagram.com/reel/DXaJejKjMFn
+12. Oct 20 2025 Carousel: 7,400; 1,284; 158; 27; 12; 1. instagram.com/p/DQCQQQSjtZe "UnityBeak Firenze"
+13. Apr 9 2026 Reel: 6,702; 2,003; 98; 18; 75; 3. instagram.com/reel/DW7bmuekzjn "Pride UnityBeak"
+14. Feb 9 2025 Reel: 6,463; 4,848; 209; 31; 21; 10. instagram.com/reel/DF1cPVtO8MU "Glowing with Pride"
+15. Apr 9 2026 Reel: 6,366; 627; 75; 3; 2; 2. instagram.com/reel/DW7N6pBCB93
+16. Dec 7 2024 Carousel: 6,151; 660; 117; 2; 1; 1. instagram.com/p/DDStHQVRvZr
+17. Jan 9 2026 Reel: 6,095; 439; 29; 8; 0; 1. instagram.com/reel/DTSZL6vjluO
+18. Apr 3 2025 Reel: 6,054; 4,307; 458; 56; 36; 9. instagram.com/reel/DIAORs3TAU2 "Proud Love and UnityBeak on Lincoln Road"
+19. Dec 26 2025 Reel: 5,532; 803; 24; 7; 2; 4. instagram.com/reel/DSuyC8XjKEh
+20. Apr 14 2026 Reel: 5,126; 245; 6; 0; 0; 0. instagram.com/reel/DXIJUx_CqNC
+21. Dec 26 2025 Reel: 5,080; 809; 33; 5; 0; 3. instagram.com/reel/DStiiLBjvhK "Hope and Resilience Christmas"
+22. Apr 11 2026 Reel: 4,975; 248; 4; 0; 0; 0. instagram.com/reel/DXAaIyaD_Nh
+23. Nov 11 2025 Reel: 4,435; 895; 83; 16; 2; 2. instagram.com/reel/DQ7TQBIjp26
+24. Nov 26 2025 Reel: 4,405; 324; 24; 0; 0; 0. instagram.com/reel/DRhiwX4Cf0f
+25. Jun 20 2025 Carousel: 4,334; 1,335; 127; 16; 4; 1. instagram.com/p/DLIvuylO8zd "press recap"
+26. Apr 19 2026 Reel: 4,226; 336; 12; 1; 0; 0. instagram.com/reel/DXUOWlUDTTN "Centuripe on hold"
+27. Apr 2 2025 Reel: 4,132; 3,067; 138; 42; 14; 2. instagram.com/reel/DH9gQCnOCXc "lands on Lincoln Road"
+28. Nov 23 2025 Reel: 3,935; 1,578; 70; 18; 14; 6. instagram.com/reel/DRYae5SDjHp "UV studio"
+29. Dec 28 2025 Reel: 3,743; 1,173; 62; 10; 3; 2. instagram.com/reel/DS0HKixjvMJ
+30. Apr 17 2026 Reel: 3,597; 195; 21; 1; 0; 0. instagram.com/reel/DXPKNlTjp_R
+
+### Meta API facts (V, Meta docs updated Oct 20 2026)
+1. Trial Reels: REELS container with trial_params {"graduation_strategy": "MANUAL"} or "SS_PERFORMANCE". Shown to non followers only.
+2. alt_text: image posts only. Reels and Stories cannot take it.
+3. Stories: media_type STORIES. No poll or question sticker parameters.
+4. 100 API published posts per 24 hours.
+5. Containers expire after 24 hours.
+6. Instagram library music cannot be added through the API.
+7. collaborators with Instagram Login: U, test on the first post.
+
+### Footage on the PC (V, viewed Dec 3): C:\Users\fyebn\Videos\Art Basel 2026 Drone
+1. DJI_0068 to DJI_0073, Dec 1 night: Wynwood storefronts and murals, Art Miami tents, inside the fair (owner multicolor duck in a booth, DJI_0072 at 1:11 to 1:31; booth duck with a big red heart, DJI_0073 at 1:11 to 1:51). Fair name per clip U.
+2. DJI_0074, Dec 2 2:58 PM: PASTEL install in the 2600 Biscayne lobby; workers, close ups, top down at 3:31 to 3:41.
+3. DJI_0075, Dec 3 1:49 PM: Detour at Moda ("THE D TOUR" sign); pink heart, Americana duck, framed pieces; North Bay Village aerials at 11:41 to 13:21.
+4. DJI_0076 to DJI_0079, Dec 3: North Bay Village, causeway and Normandy Isles aerials.
+5. DJI_0080, Dec 3 2:38 PM: Normandy Fountain, UnityBeak; top down descent and ground orbit.
+6. Not on the PC: phone media from Art Week, South Point Tower, Duck World, UV footage.
+7. Drone clips have no audio. Source files carry GPS; rendered files are stripped and checked.
+
+### Built
+1. Reel 1, "Find the ducks in Miami #1", Normandy Fountain UnityBeak. 13.9 seconds, 1080x1920, 30 fps, 35 MB, H.264, silent audio track, no GPS. Shots: top down descent (hook "CAN YOU FIND THE 14,000 DUCKS?"), the kiss, Hope, Resilience, reverse ascent for the loop. Proposed for Thu Dec 4 12:30 PM, regular plus trial. Status: waiting on owner yes (asked Dec 3).
+
+### Proposed 10 day plan (waiting on owner approval)
+1. Thu Dec 4: #1 Normandy Fountain, UnityBeak (Reel 1).
+2. Fri Dec 5: #2 PASTEL, install day behind the scenes (DJI_0074).
+3. Sat Dec 6: #3 Detour at Moda (DJI_0075).
+4. Sun Dec 7: #4 Context Art Miami (needs booth and dates; moves earlier if the fair closes first).
+5. Mon Dec 8: #5 South Point Tower (needs media).
+6. Tue Dec 9: #6 Duck World (needs address and media).
+7. Wed Dec 10: daylight to UV reveal (needs UV footage).
+8. Thu Dec 11: show reel of every location.
+9. Fri Dec 12: carousel map of every spot, pinned.
+10. Daily: Reel at 12:30 PM as regular plus trial; Story set of 3 frames the same day; evening insights table; DM and comment drafts. Collab posts once the owner gives handles.
+
+### Open owner questions (one at a time)
+1. Reel 1 go.
+2. 10 day plan approval.
+3. Pieces and show dates per location; Context booth; Detour dates.
+4. Handles for collab posts.
+5. Music: ElevenLabs (price first) or silent.
+6. Media for South Point Tower, Duck World, UV.
+7. Which spots are open to the public, for the DUCK DM reply.
