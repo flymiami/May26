@@ -190,3 +190,27 @@ Goal: Art Week visitors and locals. More views, followers, DMs from buyers and c
 5. Proposed contest rule (waiting on owner): best photo wins, judged by the owner; entries by DM until Dec 12; caption says the promotion is not sponsored, run or endorsed by Instagram.
 6. Built: teaser "Can you find the 40,000 ducks?", 12.4 seconds, 1080x1920, quick cuts: Normandy top down hook; Normandy kiss (UnityBeak); Detour at Moda (Pink Proud Love above Americana, DJI_0075 at 0:14); 2600 Biscayne (PASTEL top down, DJI_0074 at 3:25); Context Art Miami (duck with a big red heart, DJI_0073 at 1:14); end cards over the Normandy ascent. File: C:\Users\fyebn\AppData\Local\Temp\claude\s\783426381078\scratchpad\reel1\FLY_Teaser_40000_Ducks.mp4 (scratchpad, temporary). Fair clip identity as Context: U (labeled from the owner list).
 7. Proposed: teaser posts Thu Dec 4 12:30 PM in place of Reel 1; Reel 1 moves to Fri Dec 5 as spot #1. Waiting on owner yes.
+
+## Dec 3 night: teaser v3, the best shot of each location
+
+FY on teaser v1: "You put the worst shoots of each tag. The worst." He also said the idea is excellent. Every location shot was replaced.
+
+v3 file: FLY_Teaser_40000_Ducks_v3.mp4, 13.0 s, 390 frames, 9:16, 34.3 MB master (the posting copy) plus a 17.2 MB phone preview. Same caption and post plan as v1.
+
+| Output time | On screen | Shot | Source |
+|---|---|---|---|
+| 0.00 to 2.23 | CAN YOU FIND THE 40,000 DUCKS? | aerial from the Moda clip: bay, canals, Miami skyline | DJI_0075 at 719 s, 3.6x |
+| 2.23 to 3.93 | NORMANDY FOUNTAIN, UnityBeak | both ducks kissing, seen from behind, nobody in frame | DJI_0080 at 178.5 s, 1.25x |
+| 3.93 to 4.63 | no label | THE D TOUR banner | DJI_0075 at 663.3 s, 2x |
+| 4.63 to 5.40 | DETOUR AT MODA, Pink Proud Love + Americana | pink heart on the cherub against the bay | DJI_0075 at 616.5 s, 4x |
+| 5.40 to 6.17 | same label | Americana in sunlight | DJI_0075 at 623.5 s, 4x |
+| 6.17 to 7.90 | 2600 BISCAYNE, PASTEL | PASTEL in profile on its pedestal | DJI_0074 at 136.5 s, 3.5x |
+| 7.90 to 9.60 | CONTEXT ART MIAMI | the duck with the red heart, brightened | DJI_0073 at 77.5 s, 4x |
+| 9.60 to 11.53 | BEST PHOTO AT 2+ SPOTS WINS 50% OFF, a custom made artwork | hook aerial, reversed | DJI_0075 |
+| 11.53 to 13.00 | WANT TO KNOW MORE? DM US | hook aerial, reversed; the last frame matches the first, so it loops | DJI_0075 |
+
+Checks: the frames on both sides of every cut were checked (labels switch on exact frame numbers); a woman walks into the banner shot at 665.0 s, so that window ends at 664.7 s; 0 edit list atoms, moov before mdat, bitrate capped at 20 Mbps.
+
+Status: shown to FY Dec 3 night for Thu Dec 4 12:30 PM, regular Reel plus trial Reel, collaborator facundo.yebne. Waiting on his yes. Context label UNKNOWN: no Context sign in the clip; the label comes from FY's list.
+
+Lesson: compare candidate shots of each piece on a board before cutting. Use the shot where the whole piece is recognizable, lit and moving; no top down views of sculptures, no crops that cut the piece, and check the last frames of every window for people walking in.
