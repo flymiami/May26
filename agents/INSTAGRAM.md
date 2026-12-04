@@ -214,3 +214,7 @@ Checks: the frames on both sides of every cut were checked (labels switch on exa
 Status: shown to FY Dec 3 night for Thu Dec 4 12:30 PM, regular Reel plus trial Reel, collaborator facundo.yebne. Waiting on his yes. Context label UNKNOWN: no Context sign in the clip; the label comes from FY's list.
 
 Lesson: compare candidate shots of each piece on a board before cutting. Use the shot where the whole piece is recognizable, lit and moving; no top down views of sculptures, no crops that cut the piece, and check the last frames of every window for people walking in.
+
+## Dec 4: owner verdict on teaser v3
+
+FY: "your reel was the worst", then "ok, thanks". Reason not given (UNKNOWN). Teaser v3 is not posted. Nothing was ever uploaded to Zernio or created on Instagram, so nothing needed cancelling. The Thu Dec 4 12:30 PM slot is off until FY says otherwise.
