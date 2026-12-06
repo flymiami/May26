@@ -268,3 +268,12 @@ Owner yes in chat Dec 6, 1:36 AM: "can you add the reel and set the calendar for
 3. Containers accepted the collaborators parameter with Instagram Login (V). Whether the collab shows after publish: U until read back.
 4. Containers expire about 06:39 UTC Dec 7.
 5. Publish: a timer in the Claude session on the owner's PC fires at 12:30 PM Miami and calls /me/media_publish for both, then reads both back. PC held awake. If the timer fires more than 15 minutes late, ask the owner before publishing. Not live until read back.
+
+## Dec 6: PASTEL Reel published 12:30 PM Miami (read back)
+
+1. Timer fired 17:30:07 UTC, 0 minutes late. Both containers published through Composio /me/media_publish (V).
+2. Regular Reel: media id 18001613583059650, https://www.instagram.com/reel/DgmOuCZzA4m/ , Dec 6 17:30:34 UTC, REELS, is_shared_to_feed true (V, API read back). Public page, logged out (V): header "flymiami.art and facundo.yebne", Original audio, caption exactly as approved.
+3. Trial Reel: media id 17940849483407029, https://www.instagram.com/reel/DgmOwb4JV-X/ , Dec 6 17:30:52 UTC, REELS, is_shared_to_feed false (V, API read back). Public page, logged out (V): header "flymiami.art" only, no facundo.yebne; caption exactly as approved. Why the collaborator is missing on the trial: U.
+4. With Instagram Login the read API has no collaborators edge and no trial_params field ("Tried accessing nonexisting field"), so check collabs on the public permalink page. MANUAL graduation is as sent at container creation, not read back.
+5. Whether the regular Reel shows on the facundo.yebne profile grid: U (the logged out view hits the login wall).
+6. Next: evening insights for the last 48 hours, both Reels included.
