@@ -218,3 +218,39 @@ Lesson: compare candidate shots of each piece on a board before cutting. Use the
 ## Dec 4: owner verdict on teaser v3
 
 FY: "your reel was the worst", then "ok, thanks". Reason not given (UNKNOWN). Teaser v3 is not posted. Nothing was ever uploaded to Zernio or created on Instagram, so nothing needed cancelling. The Thu Dec 4 12:30 PM slot is off until FY says otherwise.
+
+## Dec 6, 12 AM to 2 AM: parallel review, reels, insights, inbox
+
+The owner asked to use his last minutes of usage before the reset on the heaviest useful job: review all drone videos and pictures and create several reels. Eight agents ran in parallel. Nothing was posted or sent.
+
+New footage (V): DJI_0081 (8:11, Dec 4 morning): UnityBeak at Normandy Fountain from the front in full sun around 80 to 160 s. DJI_0082 (5:10, Dec 5 afternoon): the pink heart behind a waterfront lobby's glass (reflections; same building as DJI_0075 not confirmed) and tower and bay aerials around 170 to 260 s.
+
+Signs (V): "art miami" on a tent entrance, DJI_0071 about 20 to 34 s. No Context sign found in DJI_0068 to DJI_0073; which fair the booth ducks are in stays UNKNOWN.
+
+Photos (V): every recent photo on the PC is from April 2025 (Proud Love rainbow heart at night, Apr 8; an inflatable duck event, Apr 6). Not Art Week. A 4:5 carousel was built and held.
+
+Reels built (scratchpad, temporary until the owner picks a home for them). Each checked frame by frame; 0 edit lists, moov first, silent audio track:
+
+| Reel | Length | Shots | Hook |
+|---|---|---|---|
+| PASTEL install day | 9.2 s | DJI_0074: whole duck, macro, hands at the base, head, eye, whole duck | THIS DUCK IS MADE OF 1,969 MINI RUBBER DUCKS |
+| Detour at Moda | 7.7 s | DJI_0075: pink heart on the cherub, Americana, THE D TOUR banner, North Bay Village aerials | HAVE YOU EVER SEEN A HEART MADE OF DUCKS? |
+| Art Week night | 8.1 s | DJI_0073 heart duck, DJI_0069 skyline, DJI_0071 lit tents and the art miami entrance, DJI_0072 multicolor duck | ABOUT 40,000 MINI RUBBER DUCKS in Miami this Art Week |
+| Flyover to UnityBeak | 9.1 s | DJI_0078 bridge and yachts, DJI_0082 skyline and sailboats, DJI_0080 approach, DJI_0081 front view | WHERE DO 14,000 MINI RUBBER DUCKS KISS? |
+| Normandy UnityBeak | pending | DJI_0080 and DJI_0081 | pending |
+
+Insights read Dec 6 12:50 AM Miami (V, API):
+
+| Posted (Miami) | Post | Views | Reach | Likes | Comments | Shares | Saved |
+|---|---|---|---|---|---|---|---|
+| Dec 3, 11:00 AM | PASTEL photo /p/DgfgahrlCVx | 873 | 475 | 76 | 5 | 1 | 1 |
+| Dec 3, 5:53 PM | Reel /reel/DggP1N9zEuw, not shown in feed | 96 | 91 | 0 | 0 | 0 | 0 |
+| Dec 3, 5:55 PM | Reel /reel/DggQBp5T6Ky | 598 | 411 | 31 | 0 | 0 | 2 |
+| Dec 5, 7:10 PM | Reel /reel/DgliJkATtXK, no caption | 425 | 285 | 42 | 1 | 2 | 2 |
+| Dec 5, 7:10 PM | Story | 25 | 22 | | | 0 | |
+
+Followers 17,357 (17,368 on Dec 3). The follows metric is not supported for Reels.
+
+Inbox (V, read only): 36 DM threads and 6 comments read for Nov 29 to Dec 6. 4 hot leads (a fair suite visit, a Detour interview, two collaboration asks); drafts wait for the owner.
+
+Proposed: PASTEL Reel Sun Dec 6 12:30 PM, regular plus trial, collaborator facundo.yebne. Waiting on owner yes.
