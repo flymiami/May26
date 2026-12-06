@@ -237,7 +237,7 @@ Reels built (scratchpad, temporary until the owner picks a home for them). Each 
 | Detour at Moda | 7.7 s | DJI_0075: pink heart on the cherub, Americana, THE D TOUR banner, North Bay Village aerials | HAVE YOU EVER SEEN A HEART MADE OF DUCKS? |
 | Art Week night | 8.1 s | DJI_0073 heart duck, DJI_0069 skyline, DJI_0071 lit tents and the art miami entrance, DJI_0072 multicolor duck | ABOUT 40,000 MINI RUBBER DUCKS in Miami this Art Week |
 | Flyover to UnityBeak | 9.1 s | DJI_0078 bridge and yachts, DJI_0082 skyline and sailboats, DJI_0080 approach, DJI_0081 front view | WHERE DO 14,000 MINI RUBBER DUCKS KISS? |
-| Normandy UnityBeak | pending | DJI_0080 and DJI_0081 | pending |
+| Normandy UnityBeak | 7.9 s | DJI_0080 kiss in shade; DJI_0081 Hope whole, heart close, Resilience whole, peace sign close, the fountain | THIS KISS IS MADE OF 14,000 MINI RUBBER DUCKS |
 
 Insights read Dec 6 12:50 AM Miami (V, API):
 
@@ -254,3 +254,5 @@ Followers 17,357 (17,368 on Dec 3). The follows metric is not supported for Reel
 Inbox (V, read only): 36 DM threads and 6 comments read for Nov 29 to Dec 6. 4 hot leads (a fair suite visit, a Detour interview, two collaboration asks); drafts wait for the owner.
 
 Proposed: PASTEL Reel Sun Dec 6 12:30 PM, regular plus trial, collaborator facundo.yebne. Waiting on owner yes.
+Normandy reel flags (V, checked frame by frame Dec 6): the kiss is the shaded Dec 3 shot with shop signs at the top and Hope's head cut at the right; the peace sign close cuts Resilience's head; the last shot is the fountain with the obelisk top cut; the loop back to the kiss is a hard cut. DJI_0081 was reviewed only from 70 to 170 s.
+PASTEL install day footage confirmed: DJI_0074 created 2026-12-02 19:58 UTC. Caption call to action for PASTEL: Comment DUCK (brief rule).
