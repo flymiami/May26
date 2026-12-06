@@ -256,3 +256,15 @@ Inbox (V, read only): 36 DM threads and 6 comments read for Nov 29 to Dec 6. 4 h
 Proposed: PASTEL Reel Sun Dec 6 12:30 PM, regular plus trial, collaborator facundo.yebne. Waiting on owner yes.
 Normandy reel flags (V, checked frame by frame Dec 6): the kiss is the shaded Dec 3 shot with shop signs at the top and Hope's head cut at the right; the peace sign close cuts Resilience's head; the last shot is the fountain with the obelisk top cut; the loop back to the kiss is a hard cut. DJI_0081 was reviewed only from 70 to 170 s.
 PASTEL install day footage confirmed: DJI_0074 created 2026-12-02 19:58 UTC. Caption call to action for PASTEL: Comment DUCK (brief rule).
+
+## Dec 6: PASTEL Reel scheduled for 12:30 PM Miami
+
+Owner yes in chat Dec 6, 1:36 AM: "can you add the reel and set the calendar for 12:30 pm?" Caption exactly as shown to him (Comment DUCK call to action).
+
+1. Video hosted on Zernio, round trip sha256 matches the master (bc7ae2b44b801bee37595e6a29fe135fdbef177aa59d2d04eb7cb6f6143c095c): https://media.zernio.com/temp/1796539102255_9f815892a14989dc_FLY_PASTEL_2600_Biscayne.mp4
+2. Containers through Composio, Graph API v24.0, both status FINISHED at 06:39 UTC (V):
+   regular Reel 17961115023294936, share_to_feed true, collaborators ["facundo.yebne"];
+   trial Reel 17961115032294936, trial_params MANUAL, collaborators ["facundo.yebne"].
+3. Containers accepted the collaborators parameter with Instagram Login (V). Whether the collab shows after publish: U until read back.
+4. Containers expire about 06:39 UTC Dec 7.
+5. Publish: a timer in the Claude session on the owner's PC fires at 12:30 PM Miami and calls /me/media_publish for both, then reads both back. PC held awake. If the timer fires more than 15 minutes late, ask the owner before publishing. Not live until read back.
