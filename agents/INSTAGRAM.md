@@ -277,3 +277,26 @@ Owner yes in chat Dec 6, 1:36 AM: "can you add the reel and set the calendar for
 4. With Instagram Login the read API has no collaborators edge and no trial_params field ("Tried accessing nonexisting field"), so check collabs on the public permalink page. MANUAL graduation is as sent at container creation, not read back.
 5. Whether the regular Reel shows on the facundo.yebne profile grid: U (the logged out view hits the login wall).
 6. Next: evening insights for the last 48 hours, both Reels included.
+
+## Dec 6, 7 PM: evening insights (read 7:01 PM Miami, Graph API v24.0, GET only)
+
+| Post | Posted (Miami) | Hours live | Views | Reach | Likes | Comments | Shares | Saved | Avg watch |
+|---|---|---|---|---|---|---|---|---|---|
+| PASTEL Reel /reel/DgmOuCZzA4m | Dec 6, 12:30 PM | 6.5 | 380 | 255 | 15 | 1 | 0 | 0 | 5.1 s of 9.2 s |
+| PASTEL trial Reel /reel/DgmOwb4JV-X | Dec 6, 12:30 PM | 6.5 | 95 | 90 | 1 | 0 | 0 | 1 | 2.9 s of 9.2 s |
+| Reel /reel/DgliJkATtXK, no caption | Dec 5, 7:10 PM | 23.9 | 831 | 600 | 60 | 3 | 3 | 4 | 4.1 s |
+| Story 18116298503226428 | Dec 5, 7:10 PM | 23.9 | 82 | 67 | | 2 replies | 0 | | |
+
+Followers 17,358 (17,357 at 12:49 AM Dec 6; 17,368 Dec 3). Following 3,605; media 339. Story: follows 0, profile visits 0.
+
+Facts (V):
+1. The Dec 5 Reel is the best post of the window and doubled since the 12:50 AM read (425 to 831 views).
+2. At a similar age the PASTEL Reel trails it: 380 views, 255 reach, 15 likes at 6.5 h against 425, 285, 42 at 5.7 h.
+3. The Dec 5 Reel carries an Instagram library track (public page: Ella Fitzgerald, "It's A Lovely Day Today"); both PASTEL Reels are silent ("Original audio"). Cause of the gap: U.
+4. No DUCK comment on the PASTEL Reel yet. New comments: @richinfitness on the PASTEL Reel; @jorge_alberto_r and @daniel_elijah_cabrera on the Dec 5 Reel. Replies drafted, waiting on the owner.
+5. The two Dec 3 Reels with the 40,000 ducks caption (DggP1N9zEuw not in feed, DggQBp5T6Ky in feed) were not published from the Claude session (no publish call in its transcript).
+
+Changes for Dec 7 (each post still waits for the owner yes):
+1. Sound on every Reel. The API cannot attach Instagram library music, so the track goes into the video file.
+2. Post at 7 PM to test the evening slot.
+3. Call to action with a reason, like the Dec 3 photo: "Comment DUCK and I'll DM you where to see her."
