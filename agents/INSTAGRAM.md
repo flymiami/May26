@@ -300,3 +300,28 @@ Changes for Dec 7 (each post still waits for the owner yes):
 1. Sound on every Reel. The API cannot attach Instagram library music, so the track goes into the video file.
 2. Post at 7 PM to test the evening slot.
 3. Call to action with a reason, like the Dec 3 photo: "Comment DUCK and I'll DM you where to see her."
+
+## Dec 7, 9 AM: morning job (read 9:03 AM Miami, Graph API v24.0, GET only)
+
+1. Overnight (V, API): no new posts. Followers 17,357 (17,358 at 7 PM Dec 6). PASTEL Reel 24 likes, 1 comment. Dec 5 Reel 63 likes, 4 comments.
+2. The owner answered @daniel_elijah_cabrera himself on the Dec 5 Reel at 8:40 PM Dec 6: "she was sold!!" (V). The duck in that Reel is sold; which piece: U. My draft for that comment is dropped. Drafts for @richinfitness (PASTEL Reel) and @jorge_alberto_r (Dec 5 Reel) are still unsent.
+3. The Dec 5 Reel (public page, V): a man posing with a multicolor duck in a gallery room, Instagram library track Ella Fitzgerald "It's A Lovely Day Today".
+4. PASTEL photo call to action, Dec 3 (V, API): "Comment DUCK and I'll tell you where to see her during Miami Art Week." It drew one DUCK comment (@gbaezuru, Dec 4); the owner answered and sent the DM.
+5. Tonight's proposal, #3 in the series: Detour at Moda v2, 8.0 s, 240 frames, 1080x1920, SAR 1:1, no GPS, silent track. Cuts on a 120 BPM grid (15 frames a beat): heart 2.0 s (DJI_0075 71.5 s), Americana 1.5 s (607.0 s), THE D TOUR banner 0.5 s (651.05 s, cropped from the top), North Bay Village aerial 1.5 s (727.0 s at 1.5x), bay 1.5 s (712.0 s), loop tail 1.0 s (70.5 s, ends where the heart shot starts). Fixed from v1: the banner shot ended with a chair sliding into the frame. File: scratchpad reels\detour\FLY_Detour_v2_silent.mp4 (temporary).
+6. Caption proposed:
+
+    Have you ever seen a heart made of ducks? 🦆
+    Pink Proud Love and Americana, rubber duck sculptures by a Miami artist, at Detour at Moda Residences, North Bay Village. Filmed during Miami Art Week.
+
+    Both are made of mini rubber ducks, part of about 40,000 across our pieces in town.
+
+    Comment DUCK and I'll tell you where to see them.
+
+    Peace, Love, and Joy.
+
+    #FlyMiamiArt #RubberDuckArt #MiamiArtWeek #MiamiArt #NorthBayVillage
+
+7. Piece names on screen: heart = Pink Proud Love, flag duck = Americana. Matched from the owner's piece list for Detour plus the names; not confirmed one by one by the owner.
+8. Music: Instagram library audio cannot be added through the API, so the track goes into the file. Priced in Higgsfield (plus plan, 1,000 credits, V): ElevenLabs Music v2.5, instrumental, two 15 s takes = 4.36 credits (one 10 s take = 1.46). Style asked: 1950s swing at 120 BPM, echoing the owner's Dec 5 track. Nothing spent; asked the owner first. The direct ElevenLabs connector needs a reconnect (permissions). Firecrawl is out of credits until Dec 8.
+9. Post time proposed: Mon Dec 7, 7:00 PM, regular plus trial, collaborator facundo.yebne. Waiting on the owner's yes to the music, then a final cut with sound for his yes to post.
+10. Detour show dates: still U.
